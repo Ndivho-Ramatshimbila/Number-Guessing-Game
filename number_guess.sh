@@ -45,3 +45,4 @@ while true; do
   fi
 done
 # Database schema: users and games tables expected
+# Game logic: user stats, guessing loop
