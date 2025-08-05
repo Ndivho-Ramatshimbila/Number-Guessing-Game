@@ -46,3 +46,4 @@ while true; do
 done
 # Database schema: users and games tables expected
 # Game logic: user stats, guessing loop
+# Input validation for non-integer guesses
